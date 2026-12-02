@@ -1,3 +1,5 @@
+import Image from 'next/image';
+
 export default function AboutPage() {
   return (
     <section className="w-full py-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
@@ -35,16 +37,14 @@ export default function AboutPage() {
         <div className="relative w-64 h-72 sm:w-72 sm:h-80 flex items-center justify-center group">
           <div className="absolute inset-0 rounded-3xl border border-blue-400/50 dark:border-blue-500/40 bg-[#dde8f6]/70 dark:bg-[#0b193d]/60 -rotate-6 transition-transform duration-300 group-hover:-rotate-8" />
           <div className="absolute inset-0 rounded-3xl border border-blue-400/60 dark:border-blue-400/40 bg-[#e6effa]/80 dark:bg-[#0d1f4a]/70 rotate-3 transition-transform duration-300 group-hover:rotate-6" />
-          <div className="relative w-full h-full rounded-3xl border-2 border-blue-400/80 dark:border-blue-500/80 shadow-[0_0_55px_rgba(59,130,246,0.16)] dark:shadow-[0_0_65px_rgba(59,130,246,0.28)] bg-gradient-to-b from-[#eef4fc] to-[#dce8f7] dark:from-[#10224f] dark:to-[#071129] flex flex-col items-center justify-center gap-3 p-6 text-center">
-            <span className="px-3.5 py-1 rounded-full text-xs font-semibold tracking-wider uppercase bg-blue-100/80 text-blue-800 dark:bg-blue-900/50 dark:text-blue-300 border border-blue-300/60 dark:border-blue-700/60">
-              Ultima
-            </span>
-            <span className="text-3xl sm:text-4xl font-extrabold tracking-tight text-blue-800 dark:text-blue-200 select-none">
-              Profile
-            </span>
-            <span className="text-xs sm:text-sm italic font-medium text-slate-600 dark:text-blue-300/80">
-              Life is just like a code
-            </span>
+          <div className="relative w-full h-full rounded-3xl border-2 border-blue-400/80 dark:border-blue-500/80 shadow-[0_0_55px_rgba(59,130,246,0.16)] dark:shadow-[0_0_65px_rgba(59,130,246,0.28)] bg-gradient-to-b from-[#eef4fc] to-[#dce8f7] dark:from-[#10224f] dark:to-[#071129] overflow-hidden">
+            <Image
+              src="/Profile_.jpeg"
+              alt="Benjie Saniel profile photo"
+              fill
+              priority
+              className="object-cover object-top select-none"
+            />
           </div>
         </div>
       </div>

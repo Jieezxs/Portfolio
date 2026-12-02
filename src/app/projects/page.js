@@ -19,7 +19,7 @@ export default function ProjectsPage() {
       banner: 'PORTFOLIO WEBSITE',
       description: 'My personal portfolio website.',
       stack: 'React · Next.js',
-      href: '#',
+      href: 'https://portfolio-lovat-kappa-60.vercel.app/',
     },
     {
       title: 'Holy Cross of Davao College',
