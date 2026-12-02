@@ -37,14 +37,14 @@ export default function AboutPage() {
         <div className="relative w-64 h-72 sm:w-72 sm:h-80 flex items-center justify-center group">
           <div className="absolute inset-0 rounded-3xl border border-blue-400/50 dark:border-blue-500/40 bg-[#dde8f6]/70 dark:bg-[#0b193d]/60 -rotate-6 transition-transform duration-300 group-hover:-rotate-8" />
           <div className="absolute inset-0 rounded-3xl border border-blue-400/60 dark:border-blue-400/40 bg-[#e6effa]/80 dark:bg-[#0d1f4a]/70 rotate-3 transition-transform duration-300 group-hover:rotate-6" />
-          <div className="relative w-full h-full rounded-3xl border-2 border-blue-400/80 dark:border-blue-500/80 shadow-[0_0_55px_rgba(59,130,246,0.16)] dark:shadow-[0_0_65px_rgba(59,130,246,0.28)] bg-black overflow-hidden">
+          <div className="relative w-full h-full rounded-3xl border-2 border-blue-400/80 dark:border-blue-500/80 shadow-[0_0_55px_rgba(59,130,246,0.16)] dark:shadow-[0_0_65px_rgba(59,130,246,0.28)] bg-gradient-to-b from-[#eef4fc] to-[#dce8f7] dark:from-[#10224f] dark:to-[#071129] overflow-hidden">
             <Image
-              src="/profile_.jpg"
+              src="/profile_.jpeg"
               alt="Benjie Saniel profile photo"
               fill
               priority
               sizes="(max-width: 640px) 256px, 288px"
-              className="object-cover object-top select-none"
+              className="object-cover object-top select-none bg-transparent"
             />
           </div>
         </div>
