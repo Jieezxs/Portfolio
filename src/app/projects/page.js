@@ -1,49 +1,6 @@
-export default function ProjectsPage() {
-  const projects = [
-    {
-      title: 'LexiLens',
-      banner: 'LEXILENS',
-      description: 'Translate and detect text using camera.',
-      stack: 'JavaScript · Firebase',
-      href: 'https://github.com/Jieezxs/LexiLens',
-    },
-    {
-      title: 'Task Tracker',
-      banner: 'TASK TRACKER',
-      description: 'Manage your tasks easily.',
-      stack: 'JavaScript · Tailwind CSS',
-      href: 'https://tasktracker-flame-kappa.vercel.app/',
-    },
-    {
-      title: 'Portfolio Website',
-      banner: 'PORTFOLIO WEBSITE',
-      description: 'My personal portfolio website.',
-      stack: 'React · Next.js',
-      href: 'https://portfolio-1-tawny-kappa.vercel.app/contact',
-    },
-    {
-      title: 'Holy Cross of Davao College',
-      banner: 'HOLY CROSS OF DAVAO COLLEGE',
-      description: 'Academic web project built for coursework.',
-      stack: 'HTML · CSS · JS',
-      href: 'https://project1-azure-gamma.vercel.app/',
-    },
-    {
-      title: 'Ecommerce',
-      banner: 'ECOMMERCE',
-      description: 'Online storefront web application with product browsing.',
-      stack: 'HTML · CSS · JS',
-      href: 'https://pt-project-onts.vercel.app/',
-    },
-    {
-      title: 'Calculator',
-      banner: 'CALCULATOR',
-      description: 'Console arithmetic calculator built with core programming logic.',
-      stack: 'C++',
-      href: 'https://github.com/Jieezxs/Calculator',
-    },
-  ];
+import { projects } from '@/data/projects';
 
+export default function ProjectsPage() {
   return (
     <section className="w-full py-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
       <div className="lg:col-span-4 space-y-6">

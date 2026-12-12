@@ -1,6 +1,8 @@
 import { Poppins } from 'next/font/google';
 import './globals.css';
 import ThemeProvider from '@/components/ThemeProvider';
+import Navbar from '@/components/Navbar';
+import Footer from '@/components/Footer';
 
 const poppins = Poppins({
   subsets: ['latin'],
@@ -16,7 +18,13 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body className={poppins.className}>
-        <ThemeProvider>{children}</ThemeProvider>
+        <ThemeProvider>
+          <Navbar />
+          <main className="max-w-7xl w-full mx-auto px-6 py-12 flex-1 flex items-center">
+            {children}
+          </main>
+          <Footer ownerName="Player" />
+        </ThemeProvider>
       </body>
     </html>
   );

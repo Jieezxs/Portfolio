@@ -1,20 +1,48 @@
 import Image from 'next/image';
+import Link from 'next/link';
 
 export default function HomePage() {
   return (
     <section className="w-full py-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-      <div className="lg:col-span-5 space-y-7">
+      <div className="lg:col-span-5 space-y-6">
         <div className="inline-flex items-center gap-3 px-5 py-2.5 rounded-full text-sm sm:text-base font-medium tracking-wide bg-[#f7faff] text-blue-900 dark:bg-[#0e1e47] dark:text-blue-200 border border-slate-300/80 dark:border-blue-700/60 shadow-xs">
           <span className="w-2.5 h-2.5 rounded-full bg-blue-600 dark:bg-blue-400" />
           <span>Welcome to my Portfolio</span>
         </div>
 
-        <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold tracking-tight leading-[1.08]">
-          Hi, I&apos;m{' '}
-          <span className="block text-blue-700 dark:text-blue-400 mt-1.5">
-            Benjie Saniel
-          </span>
-        </h1>
+        <div className="space-y-2">
+          <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold tracking-tight leading-[1.08]">
+            Hi, I&apos;m{' '}
+            <span className="block text-blue-700 dark:text-blue-400 mt-1.5">
+              Benjie Saniel
+            </span>
+          </h1>
+          <p className="text-lg sm:text-xl font-semibold text-slate-700 dark:text-blue-200 pt-1">
+            BSIT Student &amp; Aspiring Web Developer
+          </p>
+        </div>
+
+        <p className="text-sm sm:text-base text-slate-600 dark:text-blue-100/80 leading-relaxed">
+          Building clean, responsive web applications while continuously learning modern programming technologies.
+        </p>
+
+        {/* Call-to-Action Buttons */}
+        <div className="flex flex-wrap items-center gap-3 pt-1">
+          <Link
+            href="/projects"
+            className="inline-flex items-center gap-2 px-6 py-3 rounded-full text-xs sm:text-sm font-semibold bg-slate-900 text-white dark:bg-blue-500 dark:text-white hover:opacity-90 transition-all duration-200 shadow-sm"
+          >
+            <span>View Projects</span>
+            <span>-&gt;</span>
+          </Link>
+
+          <Link
+            href="/contact"
+            className="inline-flex items-center justify-center px-6 py-3 rounded-full text-xs sm:text-sm font-semibold border border-slate-300/90 dark:border-blue-700/70 bg-[#f7faff] dark:bg-[#0c1a3d] text-slate-900 dark:text-white transition-all duration-200 hover:border-blue-500 hover:bg-blue-50 dark:hover:bg-[#10224f]"
+          >
+            Contact Me
+          </Link>
+        </div>
       </div>
 
       <div className="lg:col-span-7 relative flex items-center justify-center lg:justify-end">
