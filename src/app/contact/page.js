@@ -66,7 +66,6 @@ export default function ContactPage() {
         description="Feel free to reach out if you have questions, project ideas, or collaboration opportunities."
       />
 
-      {/* Existing Contact Links */}
       <div className="space-y-3.5">
         {contacts.map((item) => (
           <a
@@ -98,7 +97,6 @@ export default function ContactPage() {
         ))}
       </div>
 
-      {/* Required Interactive Contact Form */}
       <form
         onSubmit={handleSubmit}
         noValidate

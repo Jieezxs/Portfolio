@@ -15,7 +15,6 @@ export default function Navbar() {
     <header className="w-full pt-7 px-6">
       <nav className="max-w-3xl mx-auto px-6 py-3 rounded-3xl sm:rounded-full border border-slate-200/90 dark:border-blue-800/70 bg-white/95 dark:bg-[#0b1738]/95 backdrop-blur-md shadow-sm dark:shadow-[0_8px_30px_rgba(2,6,23,0.5)]">
         <div className="flex items-center justify-between sm:justify-center gap-2 sm:gap-5">
-          {/* Mobile Hamburger Menu Button */}
           <button
             type="button"
             onClick={() => setMenuOpen(!menuOpen)}
@@ -31,7 +30,6 @@ export default function Navbar() {
             </svg>
           </button>
 
-          {/* Desktop Navigation Links */}
           <div className="hidden sm:flex items-center gap-2 sm:gap-5">
             {navLinks.map((link) => {
               const isActive = pathname === link.href;
@@ -51,7 +49,6 @@ export default function Navbar() {
             })}
           </div>
 
-          {/* Dark/Light Mode Switch */}
           <button
             onClick={toggleTheme}
             aria-label="Toggle Theme"
@@ -67,7 +64,6 @@ export default function Navbar() {
           </button>
         </div>
 
-        {/* Mobile Dropdown Menu */}
         {menuOpen && (
           <div className="sm:hidden mt-3 pt-3 border-t border-slate-200/80 dark:border-blue-800/60 flex flex-col gap-1.5">
             {navLinks.map((link) => {

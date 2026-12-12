@@ -26,7 +26,6 @@ export default function HomePage() {
           Building clean, responsive web applications while continuously learning modern programming technologies.
         </p>
 
-        {/* Call-to-Action Buttons */}
         <div className="flex flex-wrap items-center gap-3 pt-1">
           <Link
             href="/projects"
